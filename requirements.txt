@@ -2,3 +2,7 @@ streamlit
 matplotlib
 fpdf
 numpy
+python-pptx
+arabic-reshaper
+python-bidi
+Pillow
